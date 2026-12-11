@@ -3,28 +3,38 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>누리한방병원</title>
-<meta name="description" content="누리한방병원 홈페이지를 준비하고 있습니다.">
+<title>누리한방병원 | 영덕제일요양병원이 새로운 한방병원으로 바뀝니다</title>
+<meta name="description" content="영덕제일요양병원이 누리한방병원으로 이름을 바꾸고, 새로운 한방병원으로 리모델링을 진행하고 있습니다.">
 <style>
-:root{--bg:#f2f6f3;--ink:#14231f;--sub:#4a5f58;--pine:#1e4a3f;--line:#cbd8d0;
+:root{--bg:#f2f6f3;--surface:#e4ece7;--ink:#14231f;--sub:#4a5f58;--pine:#1e4a3f;--gold:#8a6420;--line:#cbd8d0;
 --serif:"Noto Serif KR","Nanum Myeongjo","AppleMyungjo","Batang",serif;
 --sans:"Pretendard","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;color-scheme:light}
-@media (prefers-color-scheme:dark){:root{--bg:#101a17;--ink:#e8f0ec;--sub:#a3b8ae;--pine:#7fc2ac;--line:#2a3d35;color-scheme:dark}}
+@media (prefers-color-scheme:dark){:root{--bg:#101a17;--surface:#18271f;--ink:#e8f0ec;--sub:#a3b8ae;--pine:#7fc2ac;--gold:#d6b46a;--line:#2a3d35;color-scheme:dark}}
 *{box-sizing:border-box}
-html,body{height:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.7;word-break:keep-all;display:flex;align-items:center;justify-content:center;padding:32px 24px}
-main{max-width:520px;width:100%;text-align:center}
-svg{width:96px;height:96px;color:var(--pine);margin-bottom:28px}
-h1{font-family:var(--serif);font-weight:800;font-size:clamp(34px,8vw,52px);margin:0 0 12px;letter-spacing:-.01em}
-.msg{font-size:19px;color:var(--sub);margin:0 0 36px}
-.contact{border-top:1px solid var(--line);padding-top:24px;font-size:16px;color:var(--sub)}
-.contact p{margin:4px 0}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.75;font-size:17px;word-break:keep-all}
+.wrap{max-width:640px;margin:0 auto;padding:64px 24px}
+svg{width:84px;height:84px;color:var(--pine);margin-bottom:24px}
+h1{font-family:var(--serif);font-weight:800;font-size:clamp(34px,8vw,50px);line-height:1.2;margin:0 0 12px;letter-spacing:-.01em}
+.tag{font-size:19px;color:var(--sub);margin:0 0 40px}
+h2{font-family:var(--serif);font-size:22px;margin:0 0 12px}
+section{padding:28px 0;border-top:1px solid var(--line)}
+section p{margin:0 0 10px}
+.change{display:flex;align-items:center;gap:14px;flex-wrap:wrap;background:var(--surface);border-left:4px solid var(--gold);padding:18px 20px;border-radius:0 8px 8px 0;margin:0 0 8px}
+.change b{font-family:var(--serif);font-size:20px}
+.change span.arrow{color:var(--gold);font-weight:700}
+dl{margin:0}
+dl div{display:grid;grid-template-columns:90px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+dt{color:var(--sub)}
+dd{margin:0}
 a{color:var(--pine);font-weight:700}
 :focus-visible{outline:3px solid var(--pine);outline-offset:3px}
+.note{color:var(--sub);font-size:15px}
+footer{padding-top:24px;border-top:1px solid var(--line);color:var(--sub);font-size:14px}
+@media (max-width:480px){dl div{grid-template-columns:1fr;gap:0}}
 </style>
 </head>
 <body>
-<main>
+<div class="wrap">
 <svg viewBox="0 0 200 200" role="img" aria-label="누리한방병원 상징 문양" fill="none" stroke="currentColor" stroke-width="3">
 <circle cx="100" cy="100" r="92"/>
 <circle cx="100" cy="100" r="78" stroke-width="1.5"/>
@@ -33,8 +43,30 @@ a{color:var(--pine);font-weight:700}
 <path d="M100 108c22 0 36-14 38-34-22 0-38 12-38 34z"/>
 </svg>
 <h1>누리한방병원</h1>
-<p class="msg">홈페이지를 준비하고 있습니다.<br>더 나은 모습으로 곧 찾아뵙겠습니다.</p>
-<div class="contact"><p>문의 <a href="mailto:ceo@ydnuri.kr">ceo@ydnuri.kr</a></p></div>
-</main>
+<p class="tag">새로운 한방병원으로 준비하고 있습니다.</p>
+
+<section>
+<h2>병원 이름이 바뀝니다</h2>
+<p class="change"><b>영덕제일요양병원</b><span class="arrow">&rarr;</span><b>누리한방병원</b></p>
+<p>영덕제일요양병원은 누리한방병원으로 이름을 바꾸는 절차를 진행하고 있습니다. 병원 이름은 관련 절차가 끝나는 대로 확정됩니다.</p>
+</section>
+
+<section>
+<h2>리모델링을 진행하고 있습니다</h2>
+<p>새로운 한방병원의 모습을 갖추기 위해 건물과 진료 환경을 리모델링하고 있습니다. 진료과목과 개원 일정은 확정되는 대로 이 페이지에서 알려드리겠습니다.</p>
+</section>
+
+<section>
+<h2>병원 정보</h2>
+<dl>
+<div><dt>주소</dt><dd>경북 영덕군 영덕읍 우곡길 52</dd></div>
+<div><dt>전화</dt><dd><a href="tel:0547331771">054-733-1771</a></dd></div>
+<div><dt>이메일</dt><dd><a href="mailto:ydnuri@ydnuri.kr">ydnuri@ydnuri.kr</a></dd></div>
+</dl>
+<p class="note" style="margin-top:14px">문의는 전화나 이메일로 해 주세요.</p>
+</section>
+
+<footer>&copy; 2026 누리한방병원 (구 영덕제일요양병원)</footer>
+</div>
 </body>
 </html>
